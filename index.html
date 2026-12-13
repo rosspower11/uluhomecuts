@@ -18,9 +18,9 @@
   <meta name="twitter:title" content="Ulu Home Cuts — Mobile Barber, Bali">
   <meta name="twitter:description" content="Mobile barber in Bali. Professional haircuts, fades, beard trims at your villa, hotel or home. Uluwatu, Canggu, Seminyak, Kuta, Nusa Dua. We come to you.">
   <meta name="twitter:image" content="https://uluhomecuts.com/images/og/hero-preview.jpg">
+  <link rel="icon" href="/images/icons/favicon.png" type="image/png">
   <link rel="icon" href="/images/icons/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/images/icons/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="/images/icons/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="/images/icons/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@ a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;displ
 .nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 20px;transition:background .3s ease}
 .nav--scrolled{background:rgba(10,10,10,.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(251,176,52,.15)}
 .nav__inner{display:flex;align-items:center;justify-content:space-between;max-width:1200px;margin:0 auto}
-.nav__logo{display:block;height:40px}
+.nav__logo{display:block;height:56px}
 .nav__logo img{height:100%;width:auto;display:block}
 .nav__links{display:none;align-items:center;gap:20px}
 .nav__links a{font-size:.78rem;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--light-gray);transition:color .3s}
@@ -301,11 +301,13 @@ a.nav__book:hover{background:var(--accent-hover);color:#111}
 .footer{padding:48px 20px 24px;background:var(--black);border-top:1px solid var(--steel)}
 .footer__inner{max-width:1200px;margin:0 auto}
 .footer__top{display:flex;flex-direction:column;gap:32px;margin-bottom:40px}
-.footer__logo{display:block;height:48px}
+.footer__logo{display:block;height:56px}
 .footer__logo img{height:100%;width:auto;display:block}
 .footer__links{display:flex;flex-wrap:wrap;gap:24px}
 .footer__links a{font-size:.8rem;color:var(--light-gray);text-transform:uppercase;letter-spacing:.1em;transition:color .3s}
 .footer__links a:hover{color:var(--accent)}
+.footer__watermark{margin-top:48px;width:100%;overflow:hidden;opacity:.15}
+.footer__watermark img{width:100%;height:auto;display:block}
 .footer__bottom{display:flex;flex-direction:column;gap:4px;padding-top:24px;border-top:1px solid rgba(255,255,255,.05)}
 .footer__bottom p{font-size:.7rem;color:var(--light-gray);letter-spacing:.05em}
 
@@ -444,7 +446,7 @@ a.nav__book:hover{background:var(--accent-hover);color:#111}
   <!-- NAV -->
   <nav class="nav">
     <div class="nav__inner">
-      <a href="#" class="nav__logo"><img src="/images/logo/logo-new.jpg" alt="Ulu Home Cut" loading="eager"></a>
+      <a href="#" class="nav__logo"><img src="/images/logo/logo-transparent.png" alt="Ulu Home Cut" loading="eager"></a>
       <div class="nav__links">
         <a href="#about">About</a>
         <a href="#areas">Areas</a>
@@ -745,7 +747,7 @@ a.nav__book:hover{background:var(--accent-hover);color:#111}
   <footer class="footer">
     <div class="footer__inner">
       <div class="footer__top">
-        <a href="#" class="footer__logo"><img src="/images/logo/logo-new.jpg" alt="Ulu Home Cut"></a>
+        <a href="#" class="footer__logo"><img src="/images/logo/logo-transparent.png" alt="Ulu Home Cut"></a>
         <div class="footer__links">
           <a href="#about">About</a>
           <a href="#areas">Areas</a>
@@ -759,6 +761,9 @@ a.nav__book:hover{background:var(--accent-hover);color:#111}
       <div class="footer__bottom">
         <p>&copy; 2025 Ulu Home Cuts. All rights reserved.</p>
         <p style="color:var(--off-white)">uluhomecuts.com</p>
+      </div>
+      <div class="footer__watermark">
+        <img src="/images/logo/logo-full-width.jpg" alt="" aria-hidden="true" loading="lazy">
       </div>
     </div>
   </footer>
